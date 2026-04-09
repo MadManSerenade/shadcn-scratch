@@ -128,3 +128,7 @@
     @apply font-sans;
     }
 }
+
+.container {
+  margin: 0 auto;
+}
